@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ADUSSA TRADING — Forex and gold market education, analysis, trading tools and manually published trade ideas.">
+  <meta name="theme-color" content="#0b111b">
+  <title>ADUSSA TRADING | Forex & Gold</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://s3.tradingview.com/tv.js" defer></script>
+  <script src="js/script.js" defer></script>
+  <script src="js/dashboard.js" defer></script>
+  <script src="js/calculator.js" defer></script>
+  <script src="js/charts.js" defer></script>
+</head>
+<body>
+  <div class="announcement"><span class="live-dot"></span> MARKET EDUCATION • ANALYSIS • TRADING TOOLS <span class="announcement-right">Trade with a plan. Manage your risk.</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ADUSSA TRADING home">
+      <span class="brand-mark">A</span><span class="brand-name">ADUSSA <b>TRADING</b><small>FOREX • GOLD • EDUCATION</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="active">Home</a><a href="#markets">Markets</a><a href="#signals">Signals</a><a href="#analysis">Analysis</a><a href="#academy">Academy</a><a href="#tools">Tools</a><a href="#calendar">Calendar</a>
+      <button class="nav-login" id="openLogin">Member login <span>↗</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> THE TRADER'S WORKSPACE</div>
+        <h1>Trade smarter.<br><em>Analyze better.</em></h1>
+        <p class="hero-lead">A focused workspace for Forex and Gold market analysis, trading education, practical tools and clearly documented trade ideas.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#markets">Explore markets <span>→</span></a><a class="btn btn-ghost" href="#academy">Start learning</a></div>
+        <div class="hero-proof"><div class="proof-avatars"><i>A</i><i>T</i><i>+</i></div><span>Learn the process. Respect the risk.</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-glow"></div>
+        <div class="chart-card">
+          <div class="chart-card-top"><div><span class="symbol-tag">XAUUSD</span><strong>Gold / U.S. Dollar</strong></div><span class="market-status"><i></i> MARKET VIEW</span></div>
+          <div class="chart-price"><strong>Gold market</strong><span>Live chart below</span></div>
+          <div class="mini-chart" aria-label="Decorative market chart">
+            <svg viewBox="0 0 520 190" role="img" aria-label="Illustrative rising candlestick chart">
+              <defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d6aa52" stop-opacity=".28"/><stop offset="1" stop-color="#d6aa52" stop-opacity="0"/></linearGradient></defs>
+              <path d="M0 145 C45 135 55 150 90 112 S145 130 180 94 S235 115 270 70 S330 100 365 55 S430 70 520 20 L520 190 L0 190Z" fill="url(#area)"/>
+              <path d="M0 145 C45 135 55 150 90 112 S145 130 180 94 S235 115 270 70 S330 100 365 55 S430 70 520 20" fill="none" stroke="#d9ad58" stroke-width="3"/>
+              <g stroke="#5a6b7f" stroke-dasharray="4 7"><path d="M0 45H520"/><path d="M0 95H520"/><path d="M0 145H520"/></g>
+            </svg>
+          </div>
+          <div class="chart-card-bottom"><span>MARKET DATA IS DISPLAYED IN THE LIVE CHART SECTION</span><span class="gold-text">ADUSSA / 01</span></div>
+        </div>
+        <div class="floating-note"><span class="note-icon">✦</span><div><b>Plan the trade</b><small>Not the profit.</small></div></div>
+      </div>
+    </section>
+
+    <section class="ticker-strip" aria-label="Market symbols">
+      <div><span>XAUUSD</span><b>GOLD</b><small>TradingView chart</small></div><div><span>EURUSD</span><b>EURO / USD</b><small>Forex major</small></div><div><span>GBPUSD</span><b>GBP / USD</b><small>Forex major</small></div><div><span>USDJPY</span><b>USD / JPY</b><small>Forex major</small></div><div><span>AUDUSD</span><b>AUD / USD</b><small>Forex major</small></div>
+    </section>
+
+    <section class="section section-wrap" id="markets">
+      <div class="section-heading"><div><div class="eyebrow">MARKET OVERVIEW</div><h2>Markets in focus<span>.</span></h2><p>Explore popular instruments using an embedded TradingView market widget.</p></div><a class="text-link" href="#analysis">View analysis <span>→</span></a></div>
+      <div class="market-grid">
+        <article class="market-card featured-market"><div class="market-card-head"><div><span class="symbol-tag">XAUUSD</span><h3>Gold / U.S. Dollar</h3></div><span class="market-icon">Au</span></div><p>Follow gold price action, structure and key market levels.</p><a href="#live-chart">Open gold chart ↗</a></article>
+        <article class="market-card"><span class="symbol-tag">EURUSD</span><h3>Euro / U.S. Dollar</h3><p>One of the most watched major currency pairs.</p><a href="#live-chart">View chart ↗</a></article>
+        <article class="market-card"><span class="symbol-tag">GBPUSD</span><h3>Pound / U.S. Dollar</h3><p>Review price movement and market context.</p><a href="#live-chart">View chart ↗</a></article>
+        <article class="market-card"><span class="symbol-tag">USDJPY</span><h3>U.S. Dollar / Yen</h3><p>Track a major pair influenced by rate expectations.</p><a href="#live-chart">View chart ↗</a></article>
+      </div>
+      <div class="widget-panel" id="live-chart"><div class="panel-heading"><div><span class="eyebrow">INTERACTIVE MARKET VIEW</span><h3>TradingView chart</h3></div><span class="data-note">External data • provider terms apply</span></div><div id="tradingview_chart" class="tv-chart"><div class="widget-fallback">The TradingView chart will load here when connected to the internet.</div></div></div>
+    </section>
+
+    <section class="section section-dark" id="signals">
+      <div class="section-wrap">
+        <div class="section-heading"><div><div class="eyebrow">TRADE IDEAS</div><h2>Trading signals<span>.</span></h2><p>Manually published trade ideas. Always verify the market before acting.</p></div><button class="btn btn-outline" id="memberSignalBtn">Member area ↗</button></div>
+        <div class="signal-toolbar"><div><span class="filter-label">SHOW</span><button class="filter-btn active" data-filter="ALL">All signals</button><button class="filter-btn" data-filter="BUY">Buy</button><button class="filter-btn" data-filter="SELL">Sell</button></div><span class="updated-label" id="signalUpdated">Demo entries • edit in admin</span></div>
+        <div class="table-wrap"><table class="signals-table"><thead><tr><th>Instrument</th><th>Direction</th><th>Entry</th><th>Stop loss</th><th>Take profit</th><th>Timeframe</th><th>Status</th></tr></thead><tbody id="signalsBody"><tr><td colspan="7" class="empty-state">No published signals yet. Admin can add a trade idea after signing in.</td></tr></tbody></table></div>
+        <p class="risk-note"><span>ⓘ</span> Signals are educational trade ideas, not personalized financial advice or guaranteed outcomes. Forex and CFDs involve substantial risk.</p>
+      </div>
+    </section>
+
+    <section class="section section-wrap" id="analysis">
+      <div class="section-heading"><div><div class="eyebrow">MARKET INTELLIGENCE</div><h2>Analysis & insights<span>.</span></h2><p>Build a repeatable process around context, confirmation and risk.</p></div></div>
+      <div class="analysis-grid">
+        <article class="analysis-card analysis-large"><div class="analysis-art gold-art"><span>XAU</span><i>↗</i></div><div class="analysis-content"><span class="article-category">GOLD • TECHNICAL ANALYSIS</span><h3>Understanding the gold market structure</h3><p>Study swing highs and lows, trend context, liquidity and confirmation before forming a scenario.</p><a href="#academy">Explore the learning guide →</a></div></article>
+        <article class="analysis-card"><div class="analysis-art structure-art"><span>MS</span></div><div class="analysis-content"><span class="article-category">PRICE ACTION</span><h3>Market structure essentials</h3><p>Learn how price forms directional swings and structural changes.</p><a href="#academy">Read lesson →</a></div></article>
+        <article class="analysis-card"><div class="analysis-art liquidity-art"><span>FVG</span></div><div class="analysis-content"><span class="article-category">LIQUIDITY</span><h3>Imbalance and fair value gaps</h3><p>Understand price inefficiencies and why context matters.</p><a href="#academy">Read lesson →</a></div></article>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="academy">
+      <div class="section-wrap">
+        <div class="section-heading"><div><div class="eyebrow">ADUSSA ACADEMY</div><h2>Learn the craft<span>.</span></h2><p>Structured learning topics for developing a more disciplined trading process.</p></div><span class="academy-stamp">LEARN<br>ANALYZE<br>REVIEW</span></div>
+        <div class="academy-grid">
+          <a class="lesson-card" href="#lesson-basics"><span class="lesson-number">01</span><span class="lesson-icon">⌁</span><h3>Forex foundations</h3><p>Currency pairs, pips, spreads, sessions and order types.</p><span class="lesson-link">Explore topic ↗</span></a>
+          <a class="lesson-card" href="#lesson-price"><span class="lesson-number">02</span><span class="lesson-icon">⌗</span><h3>Price action</h3><p>Candlesticks, support, resistance and market structure.</p><span class="lesson-link">Explore topic ↗</span></a>
+          <a class="lesson-card" href="#lesson-strategy"><span class="lesson-number">03</span><span class="lesson-icon">◈</span><h3>Trading strategies</h3><p>Scalping, trend following and Heikin Ashi concepts.</p><span class="lesson-link">Explore topic ↗</span></a>
+          <a class="lesson-card" href="#lesson-risk"><span class="lesson-number">04</span><span class="lesson-icon">◎</span><h3>Risk & psychology</h3><p>Position sizing, risk limits, journaling and patience.</p><span class="lesson-link">Explore topic ↗</span></a>
+          <a class="lesson-card" href="#lesson-msnr"><span class="lesson-number">05</span><span class="lesson-icon">⌁</span><h3>MSNR concepts</h3><p>RBS, SBR, A-Formation and V-Formation study notes.</p><span class="lesson-link">Explore topic ↗</span></a>
+          <a class="lesson-card" href="#lesson-liquidity"><span class="lesson-number">06</span><span class="lesson-icon">⟷</span><h3>Liquidity & imbalance</h3><p>Explore liquidity pools, sweeps and fair value gaps.</p><span class="lesson-link">Explore topic ↗</span></a>
+        </div>
+        <div class="lesson-details">
+          <article id="lesson-basics"><b>Forex foundations</b><p>Forex is the global market where currencies are exchanged in pairs. Learn how base and quote currencies work, and understand spreads, leverage and the risks before using a live account.</p></article>
+          <article id="lesson-price"><b>Price action</b><p>Price action study includes candle behavior, swing points, support and resistance, and the sequence of higher highs/higher lows or lower highs/lower lows.</p></article>
+          <article id="lesson-strategy"><b>Trading strategies</b><p>Every strategy needs defined conditions, invalidation, position sizing and a review process. A setup is not a guarantee of a profitable outcome.</p></article>
+          <article id="lesson-risk"><b>Risk & psychology</b><p>Learn to calculate potential loss before considering a trade. Keep a journal and avoid increasing risk to recover losses.</p></article>
+          <article id="lesson-msnr"><b>MSNR concepts</b><p>Study role reversal between support and resistance, and treat A-Formation and V-Formation as chart-pattern concepts that need clear, tested definitions.</p></article>
+          <article id="lesson-liquidity"><b>Liquidity & imbalance</b><p>Explore how traders describe areas of resting orders and rapid price movement. These concepts are interpretive and should be tested with consistent rules.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-wrap" id="tools">
+      <div class="section-heading"><div><div class="eyebrow">TRADING WORKBENCH</div><h2>Tools for your process<span>.</span></h2><p>Simple educational calculators. Confirm contract specifications with your broker.</p></div></div>
+      <div class="tools-grid">
+        <div class="tool-card"><div class="tool-title"><span class="tool-icon">⌖</span><div><h3>Risk & position size</h3><small>Estimate units from your planned risk</small></div></div>
+          <div class="form-grid"><label>Account balance<input id="balance" type="number" min="0" step="any" value="1000"></label><label>Risk per trade (%)<input id="riskPercent" type="number" min="0.01" max="100" step="any" value="1"></label><label>Entry price<input id="entryPrice" type="number" min="0" step="any" placeholder="e.g. 2000"></label><label>Stop-loss price<input id="stopPrice" type="number" min="0" step="any" placeholder="e.g. 1990"></label></div>
+          <button class="btn btn-gold btn-full" id="calcPosition">Calculate position</button><div class="calc-result" id="positionResult" aria-live="polite">Enter values to estimate your position size.</div><small class="form-hint">Simplified estimate only. Contract size, tick value, currency conversion and broker rules can change the actual lot size.</small>
+        </div>
+        <div class="tool-card"><div class="tool-title"><span class="tool-icon">⇄</span><div><h3>Risk-to-reward</h3><small>Compare planned risk and target</small></div></div>
+          <div class="form-grid"><label>Entry price<input id="rrEntry" type="number" step="any" placeholder="e.g. 2000"></label><label>Stop-loss price<input id="rrStop" type="number" step="any" placeholder="e.g. 1990"></label><label>Take-profit price<input id="rrTarget" type="number" step="any" placeholder="e.g. 2020"></label><label>Direction<select id="rrDirection"><option value="BUY">BUY</option><option value="SELL">SELL</option></select></label></div>
+          <button class="btn btn-outline btn-full" id="calcRR">Calculate ratio</button><div class="calc-result" id="rrResult" aria-live="polite">Enter entry, stop-loss and target prices.</div>
+        </div>
+      </div>
+      <div class="tool-card journal-card"><div class="tool-title"><span class="tool-icon">▤</span><div><h3>Personal trading journal</h3><small>Saved only in this browser on this device</small></div></div><div class="journal-form"><input id="journalInstrument" placeholder="Instrument (e.g. XAUUSD)"><select id="journalOutcome"><option>Planned</option><option>Win</option><option>Loss</option><option>Break-even</option></select><input id="journalNote" placeholder="Short note / lesson learned"><button class="btn btn-gold" id="addJournal">Add entry</button></div><div class="journal-list" id="journalList"><p class="empty-journal">No journal entries yet.</p></div></div>
+    </section>
+
+    <section class="section section-dark" id="calendar">
+      <div class="section-wrap">
+        <div class="section-heading"><div><div class="eyebrow">EVENT WATCH</div><h2>Economic calendar<span>.</span></h2><p>Review scheduled economic releases that may affect currency and gold markets.</p></div></div>
+        <div class="calendar-panel"><div class="calendar-intro"><div class="calendar-symbol">◷</div><div><h3>TradingView economic calendar</h3><p>Calendar data is supplied by an external provider and may be subject to availability and terms.</p></div></div><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div><div class="widget-fallback">If the calendar does not load, check your connection or visit TradingView's economic calendar.</div></div><a class="text-link" href="https://www.tradingview.com/economic-calendar/" target="_blank" rel="noopener noreferrer">Open economic calendar ↗</a></div>
+      </div>
+    </section>
+
+    <section class="section section-wrap contact-section" id="contact">
+      <div><div class="eyebrow">CONNECT WITH US</div><h2>Build your trading<br><em>knowledge.</em></h2><p>Questions about the learning content or website? Send a message below.</p><a class="contact-email" href="mailto:hello@example.com">Replace with your contact email ↗</a></div>
+      <form class="contact-form" id="contactForm"><label>Your name<input name="name" required placeholder="Enter your name"></label><label>Email address<input name="email" type="email" required placeholder="you@example.com"></label><label>Message<textarea name="message" rows="4" required placeholder="How can we help?"></textarea></label><button class="btn btn-gold btn-full" type="submit">Prepare message ↗</button><p class="form-hint" id="contactMessage">This demo prepares an email in your email application. No message is sent or stored by this website.</p></form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-main"><a class="brand" href="#home"><span class="brand-mark">A</span><span class="brand-name">ADUSSA <b>TRADING</b><small>FOREX • GOLD • EDUCATION</small></span></a><p>Trade with a plan. Learn continuously. Manage risk.</p><div class="footer-links"><a href="#markets">Markets</a><a href="#signals">Signals</a><a href="#academy">Academy</a><a href="#tools">Tools</a><a href="#contact">Contact</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> ADUSSA TRADING. All rights reserved.</span><span>Educational content only • Trading involves risk</span></div><p class="disclaimer">Risk disclosure: Forex and leveraged products are high risk and may not be suitable for all participants. You can lose some or all of your capital. Nothing on this website is investment advice, a recommendation, or a promise of returns. Do your own research and consider independent professional advice.</p></footer>
+
+  <div class="modal-backdrop" id="loginModal" aria-hidden="true"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="loginTitle"><button class="modal-close" id="closeLogin" aria-label="Close">×</button><div class="eyebrow">MEMBER ACCESS DEMO</div><h2 id="loginTitle">Welcome back<span>.</span></h2><p>This front-end starter includes a demo member area. Real authentication requires a secure server.</p><label>Email<input id="loginEmail" type="email" placeholder="admin@adussa.local"></label><label>Password<input id="loginPassword" type="password" placeholder="Demo password"></label><button class="btn btn-gold btn-full" id="loginSubmit">Sign in</button><p class="modal-help" id="loginMessage">Demo admin: admin@adussa.local / AdussaDemo2027! — change/remove before deployment.</p></div></div>
+
+  <div class="modal-backdrop" id="adminModal" aria-hidden="true"><div class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="adminTitle"><button class="modal-close" id="closeAdmin" aria-label="Close">×</button><div class="eyebrow">LOCAL DEMO ADMIN</div><h2 id="adminTitle">Manage signals<span>.</span></h2><p>Publish manually entered educational trade ideas. Entries are saved in this browser only.</p><form id="signalForm" class="admin-form"><label>Instrument<input id="sigInstrument" required placeholder="XAUUSD"></label><label>Direction<select id="sigDirection"><option>BUY</option><option>SELL</option></select></label><label>Entry<input id="sigEntry" required placeholder="e.g. 2650.00"></label><label>Stop loss<input id="sigStop" required placeholder="e.g. 2640.00"></label><label>Take profit<input id="sigTarget" required placeholder="e.g. 2670.00"></label><label>Timeframe<select id="sigTimeframe"><option>1M</option><option>5M</option><option>15M</option><option>1H</option><option>4H</option><option>1D</option></select></label><label>Status<select id="sigStatus"><option>Active</option><option>Closed</option><option>Cancelled</option></select></label><button class="btn btn-gold" type="submit">Publish signal</button></form><div class="admin-list" id="adminList"></div><button class="btn btn-outline" id="logoutBtn">Log out</button></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
